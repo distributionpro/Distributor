@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>კლიენტები</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="sidebar">
+
+
+<h1>
+Distributor<span>Pro</span>
+</h1>
+
+
+<a href="dashboard.html">📊 Dashboard</a>
+
+<a href="products.html">📦 პროდუქტები</a>
+
+<a href="clients.html">👥 კლიენტები</a>
+
+<a href="orders.html">🧾 შეკვეთები</a>
+
+<a href="index.html">🚪 გამოსვლა</a>
+
+
+</div>
+
+
+
+
+
+<div class="content">
+
+
+<h1>
+კლიენტები
+</h1>
+
+
+<p>
+მაღაზიებისა და პარტნიორების ბაზა
+</p>
+
+
+
+<div class="form-box">
+
+
+<input id="clientName" placeholder="კლიენტის სახელი">
+
+
+<input id="clientPhone" placeholder="ტელეფონი">
+
+
+<input id="clientAddress" placeholder="მისამართი">
+
+
+<input id="clientDebt" placeholder="დავალიანება">
+
+
+<button onclick="addClient()">
+
+დამატება
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="table-box">
+
+
+<h2>
+კლიენტების სია
+</h2>
+
+
+<table>
+
+
+<tr>
+
+<th>სახელი</th>
+
+<th>ტელეფონი</th>
+
+<th>მისამართი</th>
+
+<th>ვალი</th>
+
+<th>მოქმედება</th>
+
+
+</tr>
+
+
+<tbody id="clientList">
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>

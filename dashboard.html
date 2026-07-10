@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="sidebar">
+
+
+<h1>
+Distributor<span>Pro</span>
+</h1>
+
+
+<a href="dashboard.html">📊 Dashboard</a>
+
+<a href="products.html">📦 პროდუქტები</a>
+
+<a href="clients.html">👥 კლიენტები</a>
+
+<a href="orders.html">🧾 შეკვეთები</a>
+
+<a href="index.html">🚪 გამოსვლა</a>
+
+
+</div>
+
+
+
+
+
+<div class="content">
+
+
+<h1>
+Dashboard
+</h1>
+
+
+<p id="companyName">
+კომპანია
+</p>
+
+
+
+
+<div class="stats">
+
+
+<div class="stat-card">
+
+<h3>
+პროდუქტები
+</h3>
+
+<h2 id="productCount">
+0
+</h2>
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+<h3>
+კლიენტები
+</h3>
+
+<h2 id="clientCount">
+0
+</h2>
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+<h3>
+შეკვეთები
+</h3>
+
+<h2 id="orderCount">
+0
+</h2>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div class="table-box">
+
+<h2>
+ბოლო ინფორმაცია
+</h2>
+
+
+<p>
+სისტემა მზად არის სამუშაოდ.
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<script src="app.js"></script>
+
+
+<script>
+
+
+document.getElementById("companyName").innerHTML =
+localStorage.getItem("company") || "კომპანია";
+
+
+
+let products =
+JSON.parse(localStorage.getItem("products")) || [];
+
+
+let clients =
+JSON.parse(localStorage.getItem("clients")) || [];
+
+
+let orders =
+JSON.parse(localStorage.getItem("orders")) || [];
+
+
+
+document.getElementById("productCount").innerHTML =
+products.length;
+
+
+document.getElementById("clientCount").innerHTML =
+clients.length;
+
+
+document.getElementById("orderCount").innerHTML =
+orders.length;
+
+
+</script>
+
+
+
+</body>
+
+</html>

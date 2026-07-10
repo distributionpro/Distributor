@@ -1,0 +1,343 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    background:#070707;
+    color:white;
+}
+
+
+
+/* ღილაკები */
+
+button{
+
+    background:#e10600;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+button:hover{
+
+    background:#ff2b25;
+
+}
+
+
+
+
+/* Input */
+
+input, select{
+
+    width:100%;
+    background:#1b1b1b;
+    color:white;
+    border:1px solid #333;
+    padding:15px;
+    border-radius:10px;
+    margin:8px 0;
+
+}
+
+
+input:focus{
+
+    border-color:#e10600;
+    outline:none;
+
+}
+
+
+
+/* Logo */
+
+
+.logo{
+
+    font-size:32px;
+    font-weight:bold;
+
+}
+
+
+.logo span{
+
+    color:#e10600;
+
+}
+
+
+
+
+/* Sidebar */
+
+
+.sidebar{
+
+    position:fixed;
+    left:0;
+    top:0;
+
+    width:260px;
+    height:100vh;
+
+    background:#0d0d0d;
+
+    padding:30px;
+
+    border-right:1px solid #222;
+
+}
+
+
+
+.sidebar h1{
+
+    margin-bottom:40px;
+
+}
+
+
+
+.sidebar span{
+
+    color:#e10600;
+
+}
+
+
+
+.sidebar a{
+
+    display:block;
+
+    color:#aaa;
+
+    text-decoration:none;
+
+    padding:15px 0;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+
+
+.sidebar a:hover{
+
+    color:white;
+
+    padding-left:10px;
+
+}
+
+
+
+
+/* მთავარი კონტენტი */
+
+
+.content{
+
+    margin-left:260px;
+
+    padding:50px;
+
+}
+
+
+
+
+.content h1{
+
+    font-size:40px;
+
+}
+
+
+
+.content p{
+
+    color:#aaa;
+
+    margin-top:10px;
+
+}
+
+
+
+
+/* ბარათები */
+
+
+.stats{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+
+
+
+.stat-card{
+
+    flex:1;
+
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    border:1px solid #222;
+
+}
+
+
+
+.stat-card:hover{
+
+    border-color:#e10600;
+
+}
+
+
+
+.stat-card h2{
+
+    color:#e10600;
+
+    font-size:35px;
+
+    margin-top:15px;
+
+}
+
+
+
+
+/* ფორმები */
+
+
+.form-box{
+
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin-top:30px;
+
+    max-width:600px;
+
+}
+
+
+
+
+
+/* ცხრილი */
+
+
+.table-box{
+
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin-top:40px;
+
+}
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+
+
+th{
+
+    color:#e10600;
+
+}
+
+
+
+td, th{
+
+    padding:15px;
+
+    border-bottom:1px solid #333;
+
+    text-align:left;
+
+}
+
+
+
+
+/* Login */
+
+
+.login-box{
+
+    width:380px;
+
+    margin:120px auto;
+
+    background:#151515;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 0 50px rgba(225,0,0,.2);
+
+}
+
+
+
+.login-box h1{
+
+    margin-bottom:30px;
+
+}
+
+
+
+.login-box span{
+
+    color:#e10600;
+
+}

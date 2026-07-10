@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>შეკვეთები | DistributorPro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="sidebar">
+
+<h1>
+Distributor<span>Pro</span>
+</h1>
+
+
+<a href="dashboard.html">📊 Dashboard</a>
+
+<a href="products.html">📦 პროდუქტები</a>
+
+<a href="clients.html">👥 კლიენტები</a>
+
+<a href="orders.html">🧾 შეკვეთები</a>
+
+<a href="index.html">🚪 გამოსვლა</a>
+
+
+</div>
+
+
+
+
+
+<div class="content">
+
+
+<h1>
+შეკვეთები
+</h1>
+
+
+<p>
+გაყიდვების მართვა
+</p>
+
+
+
+<div class="form-box">
+
+
+<input id="orderClient" placeholder="კლიენტი">
+
+
+<input id="orderProduct" placeholder="პროდუქტი">
+
+
+<input id="orderQuantity" placeholder="რაოდენობა">
+
+
+<select id="orderStatus">
+
+<option>
+ახალი
+</option>
+
+<option>
+დამუშავებაში
+</option>
+
+<option>
+გზაში
+</option>
+
+<option>
+დასრულებული
+</option>
+
+
+</select>
+
+
+
+<button onclick="addOrder()">
+შეკვეთის დამატება
+</button>
+
+
+
+</div>
+
+
+
+
+
+<div class="table-box">
+
+
+<h2>
+შეკვეთების სია
+</h2>
+
+
+
+<table>
+
+
+<tr>
+
+<th>
+კლიენტი
+</th>
+
+
+<th>
+პროდუქტი
+</th>
+
+
+<th>
+რაოდენობა
+</th>
+
+
+<th>
+სტატუსი
+</th>
+
+
+<th>
+მოქმედება
+</th>
+
+
+</tr>
+
+
+
+<tbody id="orderList">
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
